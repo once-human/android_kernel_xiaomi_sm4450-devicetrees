@@ -21,10 +21,10 @@
 	/delete-property/ qcom,thermal-mitigation;
 	/delete-property/ qcom,thermal-mitigation-step;
 	xiaomi,smart-chg-enable;
-	xiaomi,smart-chg-temp = <400>;
+	xiaomi,smart-chg-temp = <410>;
 	xiaomi,smart-chg-skin-zone = "quiet_therm";
-	xiaomi,smart-chg-skin-temp = <410>;
-	xiaomi,smart-chg-min-fcc-ua = <900000>;
+	xiaomi,smart-chg-skin-temp = <420>;
+	xiaomi,smart-chg-min-fcc-ua = <1800000>;
 	xiaomi,smart-chg-down-ua = <1000000>;
 	xiaomi,smart-chg-up-ua = <2000000>;
 	xiaomi,smart-chg-gain-ua = <30000>;
